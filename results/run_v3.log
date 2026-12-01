@@ -1,0 +1,58 @@
+               MAE   RMSE  MAPE_%   MASE       periode
+Naïf J-1     2.572  3.864   3.233  1.202     juin-août
+HistGB v1    4.388  7.091   5.139  2.051     juin-août
+LSTM v1      2.310  3.561   2.875  1.080     juin-août
+GRU v1       2.184  3.359   2.720  1.021     juin-août
+Ensemble v1  2.765  4.227   3.342  1.292     juin-août
+HistGB v2    3.413  4.916   4.109  1.595     juin-août
+LSTM v2      2.250  3.351   2.802  1.052     juin-août
+GRU v2       2.195  3.207   2.741  1.026     juin-août
+Ensemble v2  2.409  3.478   2.964  1.126     juin-août
+HistGB v3    2.278  3.267   2.871  1.065     juin-août
+Ensemble v3  2.150  3.175   2.682  1.005     juin-août
+Naïf J-1     2.194  3.276   3.451  1.025      sept-déc
+HistGB v1    1.411  2.150   2.219  0.659      sept-déc
+LSTM v1      1.386  2.100   2.171  0.648      sept-déc
+GRU v1       1.411  2.142   2.202  0.660      sept-déc
+Ensemble v1  1.355  2.065   2.124  0.633      sept-déc
+HistGB v2    1.401  2.141   2.194  0.655      sept-déc
+LSTM v2      1.347  1.977   2.090  0.629      sept-déc
+GRU v2       1.375  2.032   2.135  0.643      sept-déc
+Ensemble v2  1.321  1.977   2.056  0.617      sept-déc
+HistGB v3    1.330  1.989   2.059  0.622      sept-déc
+Ensemble v3  1.296  1.925   2.010  0.606      sept-déc
+Naïf J-1     2.357  3.542   3.357  1.102        7 mois
+HistGB v1    2.697  4.934   3.481  1.260        7 mois
+LSTM v1      1.786  2.826   2.475  0.834        7 mois
+GRU v1       1.745  2.735   2.426  0.816        7 mois
+Ensemble v1  1.964  3.184   2.650  0.918        7 mois
+HistGB v2    2.270  3.611   3.021  1.061        7 mois
+LSTM v2      1.737  2.659   2.398  0.812        7 mois
+GRU v2       1.729  2.606   2.397  0.808        7 mois
+Ensemble v2  1.791  2.729   2.448  0.837        7 mois
+HistGB v3    1.740  2.619   2.410  0.813        7 mois
+Ensemble v3  1.665  2.542   2.300  0.778        7 mois
+Naïf J-1     4.718  6.553   7.049  2.205  jours fériés
+HistGB v1    4.682  6.813   7.087  2.188  jours fériés
+LSTM v1      4.557  6.631   6.857  2.130  jours fériés
+GRU v1       4.406  6.502   6.681  2.059  jours fériés
+Ensemble v1  4.518  6.607   6.826  2.111  jours fériés
+HistGB v2    5.220  7.756   7.388  2.440  jours fériés
+LSTM v2      3.848  5.761   5.778  1.798  jours fériés
+GRU v2       3.763  5.822   5.709  1.758  jours fériés
+Ensemble v2  3.987  6.047   5.945  1.863  jours fériés
+HistGB v3    3.910  6.059   5.936  1.827  jours fériés
+Ensemble v3  3.625  5.770   5.504  1.694  jours fériés 
+                6     7     8     9     10    11    12
+Naïf J-1     2.47  2.81  2.43  2.68  1.95  2.08  2.07
+HistGB v1    2.28  8.44  2.37  1.95  0.96  1.52  1.22
+LSTM v1      1.79  2.42  2.71  2.09  0.94  1.44  1.09
+GRU v1       1.79  2.34  2.41  2.16  0.94  1.42  1.14
+Ensemble v1  1.85  3.97  2.44  2.01  0.89  1.44  1.10
+HistGB v2    2.17  5.28  2.75  2.01  0.94  1.55  1.13
+LSTM v2      1.80  2.31  2.63  1.83  0.97  1.48  1.13
+GRU v2       1.84  2.36  2.36  1.93  0.98  1.44  1.17
+Ensemble v2  1.84  2.89  2.47  1.84  0.92  1.44  1.10
+HistGB v3    2.13  2.27  2.43  1.87  0.93  1.41  1.12
+Ensemble v3  1.79  2.27  2.38  1.80  0.91  1.40  1.09 
+ {'dm_7_mois': {'HistGB v3 vs HistGB v1': (-2.113942547026424, 0.03568892995090944), 'Ensemble v3 vs Naïf J-1': (-7.159133646781013, 1.3108540543113526e-11), 'Ensemble v3 vs LSTM v1': (-3.0309496753099903, 0.0027413765874205903), 'Ensemble v3 vs GRU v2': (-4.074599785155164, 6.5143711724e-05), 'Ensemble v3 vs Ensemble v1': (-2.3174545797749655, 0.021433092640775944)}, 'couverture_90': 0.9222972972972973, 'largeur': 8.474683283312405, 'couverture_par_mois': {'7': 0.919, '8': 0.872, '9': 0.947, '10': 0.965, '11': 0.881, '12': 0.947}}

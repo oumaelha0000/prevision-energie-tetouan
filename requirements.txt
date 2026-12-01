@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+statsmodels
+scipy
+torch
+matplotlib
+pytest

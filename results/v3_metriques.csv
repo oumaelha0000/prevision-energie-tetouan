@@ -1,0 +1,45 @@
+,MAE,RMSE,MAPE_%,MASE,periode
+Naïf J-1,2.572,3.864,3.233,1.202,juin-août
+HistGB v1,4.388,7.091,5.139,2.051,juin-août
+LSTM v1,2.31,3.561,2.875,1.08,juin-août
+GRU v1,2.184,3.359,2.72,1.021,juin-août
+Ensemble v1,2.765,4.227,3.342,1.292,juin-août
+HistGB v2,3.413,4.916,4.109,1.595,juin-août
+LSTM v2,2.25,3.351,2.802,1.052,juin-août
+GRU v2,2.195,3.207,2.741,1.026,juin-août
+Ensemble v2,2.409,3.478,2.964,1.126,juin-août
+HistGB v3,2.278,3.267,2.871,1.065,juin-août
+Ensemble v3,2.15,3.175,2.682,1.005,juin-août
+Naïf J-1,2.194,3.276,3.451,1.025,sept-déc
+HistGB v1,1.411,2.15,2.219,0.659,sept-déc
+LSTM v1,1.386,2.1,2.171,0.648,sept-déc
+GRU v1,1.411,2.142,2.202,0.66,sept-déc
+Ensemble v1,1.355,2.065,2.124,0.633,sept-déc
+HistGB v2,1.401,2.141,2.194,0.655,sept-déc
+LSTM v2,1.347,1.977,2.09,0.629,sept-déc
+GRU v2,1.375,2.032,2.135,0.643,sept-déc
+Ensemble v2,1.321,1.977,2.056,0.617,sept-déc
+HistGB v3,1.33,1.989,2.059,0.622,sept-déc
+Ensemble v3,1.296,1.925,2.01,0.606,sept-déc
+Naïf J-1,2.357,3.542,3.357,1.102,7 mois
+HistGB v1,2.697,4.934,3.481,1.26,7 mois
+LSTM v1,1.786,2.826,2.475,0.834,7 mois
+GRU v1,1.745,2.735,2.426,0.816,7 mois
+Ensemble v1,1.964,3.184,2.65,0.918,7 mois
+HistGB v2,2.27,3.611,3.021,1.061,7 mois
+LSTM v2,1.737,2.659,2.398,0.812,7 mois
+GRU v2,1.729,2.606,2.397,0.808,7 mois
+Ensemble v2,1.791,2.729,2.448,0.837,7 mois
+HistGB v3,1.74,2.619,2.41,0.813,7 mois
+Ensemble v3,1.665,2.542,2.3,0.778,7 mois
+Naïf J-1,4.718,6.553,7.049,2.205,jours fériés
+HistGB v1,4.682,6.813,7.087,2.188,jours fériés
+LSTM v1,4.557,6.631,6.857,2.13,jours fériés
+GRU v1,4.406,6.502,6.681,2.059,jours fériés
+Ensemble v1,4.518,6.607,6.826,2.111,jours fériés
+HistGB v2,5.22,7.756,7.388,2.44,jours fériés
+LSTM v2,3.848,5.761,5.778,1.798,jours fériés
+GRU v2,3.763,5.822,5.709,1.758,jours fériés
+Ensemble v2,3.987,6.047,5.945,1.863,jours fériés
+HistGB v3,3.91,6.059,5.936,1.827,jours fériés
+Ensemble v3,3.625,5.77,5.504,1.694,jours fériés

@@ -1,0 +1,7 @@
+,precision_horaire,rappel_evenement,rappel_pic,rappel_creux,rappel_fige,fausses_alertes_par_jour
+Charge brute (profil horaire),0.307,0.537,0.264,0.65,0.719,1.071
+Charge brute (profil horaire) (calib. glissante 28 j),0.744,0.747,0.621,0.815,0.815,0.277
+Résidu naïf J-1,0.964,0.554,0.479,0.523,0.665,0.021
+Résidu naïf J-1 (calib. glissante 28 j),0.823,0.679,0.607,0.665,0.769,0.154
+Résidu HistGB,1.0,0.594,0.486,0.554,0.75,0.0
+Résidu HistGB (calib. glissante 28 j),0.884,0.882,0.871,0.888,0.888,0.129

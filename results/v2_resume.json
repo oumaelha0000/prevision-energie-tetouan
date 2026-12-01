@@ -1,0 +1,86 @@
+{
+ "diebold_mariano": {
+  "confirmation_juin_aout: HistGB v2 vs HistGB v1": [
+   -1.8466122699179774,
+   0.06805363386041166
+  ],
+  "confirmation_juin_aout: LSTM v2 vs LSTM v1": [
+   -0.868136991651274,
+   0.3876030458414227
+  ],
+  "confirmation_juin_aout: GRU v2 vs GRU v1": [
+   0.17865994620659775,
+   0.8586018780117451
+  ],
+  "confirmation_juin_aout: Ensemble v2 vs Ensemble v1": [
+   -2.1810294325878776,
+   0.031759511949798265
+  ],
+  "confirmation_juin_aout: Ensemble v2 vs Naïf J-1": [
+   -0.8109907867878492,
+   0.41948699557681945
+  ],
+  "confirmation_juin_aout: Ensemble v1 vs LSTM v1": [
+   1.7101923195022553,
+   0.09063785064442217
+  ],
+  "sept_dec_deja_vu: HistGB v2 vs HistGB v1": [
+   -0.28661432989287894,
+   0.7749019047384311
+  ],
+  "sept_dec_deja_vu: LSTM v2 vs LSTM v1": [
+   -0.8837500169531147,
+   0.37859832073811495
+  ],
+  "sept_dec_deja_vu: GRU v2 vs GRU v1": [
+   -0.963876352423993,
+   0.3370463005131361
+  ],
+  "sept_dec_deja_vu: Ensemble v2 vs Ensemble v1": [
+   -1.105113353288678,
+   0.2713212960798627
+  ],
+  "sept_dec_deja_vu: Ensemble v2 vs Naïf J-1": [
+   -14.289819344610807,
+   1.1532819732365409e-27
+  ],
+  "sept_dec_deja_vu: Ensemble v1 vs LSTM v1": [
+   -2.0502718204376436,
+   0.042516246675184215
+  ]
+ },
+ "intervalles": {
+  "Naïf J-1": {
+   "couverture_90": 0.9286036036036036,
+   "largeur_moyenne": 12.360354821895015,
+   "couv_mois_7": 0.909,
+   "couv_mois_8": 0.961,
+   "couv_mois_9": 0.899,
+   "couv_mois_10": 0.948,
+   "couv_mois_11": 0.917,
+   "couv_mois_12": 0.933
+  },
+  "Ensemble v1": {
+   "couverture_90": 0.9213963963963964,
+   "largeur_moyenne": 10.433056794515053,
+   "couv_mois_7": 0.868,
+   "couv_mois_8": 0.923,
+   "couv_mois_9": 0.954,
+   "couv_mois_10": 0.965,
+   "couv_mois_11": 0.869,
+   "couv_mois_12": 0.949
+  },
+  "Ensemble v2": {
+   "couverture_90": 0.9182432432432432,
+   "largeur_moyenne": 8.999672033088787,
+   "couv_mois_7": 0.886,
+   "couv_mois_8": 0.895,
+   "couv_mois_9": 0.943,
+   "couv_mois_10": 0.964,
+   "couv_mois_11": 0.872,
+   "couv_mois_12": 0.95
+  }
+ },
+ "n_feries": 13,
+ "duree_s": 646
+}
